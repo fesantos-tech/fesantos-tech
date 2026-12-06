@@ -1,12 +1,10 @@
 <!-- CABEÇALHO -->
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&FF85B3&height=180&section=header&text=Fernanda%20Santos&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=9370DB&height=150&section=header&text=Fernanda%20Santos&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
 <h1 align="left">💜 Oiii, eu sou a Fernanda!</h1>
 
 <p align="left">
   Estudante de <strong>Ciência da Computação</strong>, construindo minha jornada no universo da tecnologia, com foco em <strong>Análise de Dados e Inteligência Artificial</strong>.
-  <br><br>
-  Estou desenvolvendo minhas habilidades e transformando cada aprendizado em conhecimento prático, sempre buscando evoluir profissionalmente.
 </p>
 
 <br>
@@ -140,4 +138,4 @@ src="https://github-readme-stats.vercel.app/api/top-langs/?username=fesantos-tec
 <br>
 
 <!-- RODAPÉ -->
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&FF85B3&height=120&section=footer"/>
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=9370DB&height=110&section=footer"/>
