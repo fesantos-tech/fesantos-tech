@@ -1,4 +1,4 @@
-<h1 align="center">Olá! Eu sou Fernanda Santos 👋</h1>
+<h1 align="center">Olá! Eu sou Fernanda Santos 🩷</h1>
 
 <h3 align="center">
   Estudante de Ciência da Computação | Futura Analista de Dados
