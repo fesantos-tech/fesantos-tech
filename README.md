@@ -40,26 +40,21 @@
 </div>
 
 <!-- ESTATÍSTICAS DO GITHUB -->
-<h2>📊 Minhas estatísticas</h2>
+<h3>📊 Minhas estatísticas</h3>
 
-<table align="center">
-  <tr>
-    <td>
+<div align="center">
       <img
-        src="https://github-stats-extended.vercel.app/api?username=fesantos-tech&show_icons=true&theme=dracula&hide_border=true&title_color=9370DB&icon_color=9370DB&locale=pt-br"
-        width="400"
+        src="https://github-stats-extended.vercel.app/api?username=fesantos-tech&show_icons=true&theme=dracula&hide_border=false&title_color=9370DB&icon_color=9370DB&locale=pt-br"
+        height="150"
         alt="Estatísticas do GitHub"
-      />
-    </td>
-    <td>
+      /> 
       <img
-        src="https://github-stats-extended.vercel.app/api/top-langs/?username=fesantos-tech&layout=compact&langs_count=8&theme=dracula&hide_border=true&title_color=9370DB&locale=pt-br&custom_title=Linguagens%20mais%20utilizadas"
-        width="300"
+        src="https://github-stats-extended.vercel.app/api/top-langs/?username=fesantos-tech&layout=donut&langs_count=8&theme=dracula&hide_border=false&title_color=9370DB&locale=pt-br&custom_title=Linguagens%20mais%20utilizadas"
+        height="150"
         alt="Linguagens mais utilizadas"
       />
-    </td>
-  </tr>
-</table>
+</div>
+</p>
 
 <!-- CONTADOR DE VISITAS -->
 <div align="center">
