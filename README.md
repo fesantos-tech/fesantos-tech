@@ -54,7 +54,11 @@
         alt="Linguagens mais utilizadas"
       />
 </div>
-</p>
+
+<!-- COBRINHA -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/fesantos-tech/fesantos-tech/output/github-contribution-grid-snake-dark.svg" alt="cobrinha" />
+</div>
 
 <!-- CONTADOR DE VISITAS -->
 <div align="center">
