@@ -1,5 +1,5 @@
 <!-- CABEÇALHO -->
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=9370DB&height=170&section=header&text=Fernanda%20Santos&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=9370DB&height=160&section=header&text=Fernanda%20Santos&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
 <h1 align="left">💜 Oiii, eu sou a Fernanda!</h1>
 
@@ -68,4 +68,4 @@
 <br>
 
 <!-- RODAPÉ -->
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=9370DB&height=150&section=footer"/>
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=9370DB&height=120&section=footer"/>
